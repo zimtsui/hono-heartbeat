@@ -1,0 +1,24 @@
+{
+  "name": "@zimtsui/hono-heartbeat",
+  "exports": "./build/heartbeat.js",
+  "engines": {
+    "node": ">=24"
+  },
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc -b ./src/tsconfig.json",
+    "clean": "rm -rf ./build",
+    "prune": "rm -rf ./src"
+  },
+  "author": "Zim",
+  "peerDependencies": {
+    "hono": "^4.13.17"
+  },
+  "dependencies": {
+    "@types/node": "^24.12.2"
+  },
+  "devDependencies": {
+    "typescript": "^6.0.3"
+  }
+}
